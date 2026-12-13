@@ -25,7 +25,7 @@ def create_ghostface(image_path, width=120):
 
 if __name__ == “__main__”:
     try:
-        art = create_ghostface(“ghostface.jpg”)
+        art = create_ghostface(“rob-griffin-gkzJ8BnGZo-unsplash.jpg”))
 
         print(art)
 
